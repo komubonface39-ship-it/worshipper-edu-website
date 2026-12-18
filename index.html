@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102344">
+<meta name="description" content="Worshipper Edu provides smart digital solutions for schools, teachers and learners.">
+<title>Worshipper Edu | Empowering Schools</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy:#102344;
+  --blue:#1769aa;
+  --gold:#e8b64c;
+  --light:#f5f8fc;
+  --white:#fff;
+  --text:#263449;
+  --muted:#68778b;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,sans-serif;color:var(--text);line-height:1.65}
+a{text-decoration:none;color:inherit}
+img{display:block;width:100%;object-fit:cover}
+.container{width:min(1120px,90%);margin:auto}
+header{position:sticky;top:0;z-index:1000;background:#fff;box-shadow:0 2px 15px #10234412}
+.navbar{min-height:76px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:24px;font-weight:800;color:var(--navy)}
+.logo span{color:var(--gold)}
+.nav-links{display:flex;align-items:center;gap:27px;list-style:none}
+.nav-links a{font-size:14px;font-weight:600}
+.nav-links a:hover{color:var(--blue)}
+.nav-button{background:var(--navy);color:white!important;padding:12px 20px;border-radius:7px}
+.menu-toggle{display:none;border:0;background:none;color:var(--navy);font-size:28px;cursor:pointer}
+.hero{background:linear-gradient(115deg,#102344,#174d7c);color:white;padding:90px 0}
+.hero-content{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:55px}
+.hero-label{color:var(--gold);font-size:13px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.12;margin:18px 0}
+.hero p{color:#dce7f4;font-size:17px;margin-bottom:30px}
+.hero-image{height:390px;border-radius:16px;border:5px solid #ffffff25}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-block;padding:14px 23px;border-radius:7px;font-size:14px;font-weight:700}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-outline{border:1px solid #ffffff90;color:white}
+section{scroll-margin-top:85px}
+.section{padding:85px 0}
+.section-light{background:var(--light)}
+.section-heading{text-align:center;margin-bottom:45px}
+.section-heading small{color:var(--blue);font-weight:800;letter-spacing:2px}
+.section-heading h2{font-size:34px;color:var(--navy);margin:12px 0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:45px}
+.about-image{height:340px;border-radius:14px}
+.about-text h2{font-size:34px;color:var(--navy);line-height:1.2;margin:15px 0}
+.about-text p{margin:12px 0;color:var(--muted)}
+.features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.feature-card{background:white;padding:28px;border-radius:12px;box-shadow:0 5px 20px #1023440a;transition:.25s}
+.feature-card:hover{transform:translateY(-5px);box-shadow:0 10px 25px #10234415}
+.feature-number{color:var(--gold);font-size:14px;font-weight:800}
+.feature-card h3{color:var(--navy);margin:10px 0}
+.feature-card p{color:var(--muted);font-size:14px}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.gallery-grid img{height:220px;border-radius:12px}
+.gallery-caption{text-align:center;color:var(--muted);font-size:13px;margin-top:8px}
+.gallery-item{min-width:0}
+.cta{background:linear-gradient(115deg,#102344,#1769aa);color:white;text-align:center;padding:75px 20px}
+.cta h2{font-size:34px;margin-bottom:15px}
+.cta p{color:#dce7f4;margin-bottom:25px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}
+.contact-card{background:var(--light);padding:28px;border-radius:12px}
+.contact-card h3{color:var(--navy);margin-bottom:12px}
+.contact-card p{margin:8px 0;color:var(--muted)}
+footer{background:#0b1930;color:#dce7f4;padding:35px 0}
+.footer-content{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer .logo{color:white}
+footer p{font-size:13px;color:#b7c4d5}
+@media(max-width:850px){
+ .features-grid{grid-template-columns:repeat(2,1fr)}
+ .gallery-grid{grid-template-columns:repeat(2,1fr)}
+ .hero-content{gap:30px}
+}
+@media(max-width:650px){
+ .navbar{min-height:68px}
+ .menu-toggle{display:block}
+ .nav-links{display:none;position:absolute;top:68px;left:0;width:100%;background:white;padding:22px 5%;flex-direction:column;align-items:flex-start;gap:20px;box-shadow:0 8px 15px #10234415}
+ .nav-links.open{display:flex}
+ .hero{padding:65px 0}
+ .hero-content,.about-grid,.contact-grid{grid-template-columns:1fr}
+ .hero-image{height:260px}
+ .hero h1{font-size:39px}
+ .section{padding:65px 0}
+ .section-heading h2,.about-text h2,.cta h2{font-size:28px}
+ .features-grid{grid-template-columns:1fr}
+ .gallery-grid{grid-template-columns:1fr 1fr;gap:12px}
+ .gallery-grid img{height:160px}
+ .footer-content{flex-direction:column}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container navbar">
+    <a href="#home" class="logo">Worshipper<span>Edu</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#learning">Learning</a></li>
+      <li><a href="#contact" class="nav-button">Contact Us</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-content">
+    <div>
+      <div class="hero-label">A smarter future for education</div>
+      <h1>Empowering Schools. Transforming Learning.</h1>
+      <p>Worshipper Edu brings teaching, learning and school administration together through smart digital solutions designed to empower modern schools.</p>
+      <div class="hero-actions">
+        <a href="#features" class="btn btn-gold">Explore Our Platform</a>
+        <a href="#about" class="btn btn-outline">Discover More</a>
+      </div>
+    </div>
+    <img class="hero-image" src="images/kenyan-classroom-hero.jpg" alt="Learners participating in a Kenyan classroom lesson">
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container about-grid">
+    <img class="about-image" src="images/kenyan-primary-school-building.jpg" alt="Kenyan primary school building">
+    <div class="about-text">
+      <small style="color:#1769aa;font-weight:800;letter-spacing:2px">ABOUT WORSHIPPER EDU</small>
+      <h2>Technology That Makes Education Better</h2>
+      <p>Worshipper Edu is designed to support schools by bringing essential educational and administrative activities into one convenient digital platform.</p>
+      <p>Our goal is to help teachers plan effectively, support learners and make school management easier through accessible technology.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section-light" id="features">
+  <div class="container">
+    <div class="section-heading">
+      <small>OUR PLATFORM</small>
+      <h2>Everything Schools Need</h2>
+      <p>Digital tools designed to support modern education.</p>
+    </div>
+
+    <div class="features-grid">
+      <article class="feature-card"><span class="feature-number">01</span><h3>AI Curriculum Planner</h3><p>Support teachers in preparing curriculum designs and lesson plans.</p></article>
+      <article class="feature-card"><span class="feature-number">02</span><h3>AI Slide Generator</h3><p>Create engaging teaching presentations for classroom learning.</p></article>
+      <article class="feature-card"><span class="feature-number">03</span><h3>Online Assessments</h3><p>Prepare and manage assessments to monitor learner progress.</p></article>
+      <article class="feature-card"><span class="feature-number">04</span><h3>School Management</h3><p>Organise important school administration activities.</p></article>
+      <article class="feature-card"><span class="feature-number">05</span><h3>Learner Management</h3><p>Support learner records and academic progress tracking.</p></article>
+      <article class="feature-card"><span class="feature-number">06</span><h3>Reports and Analytics</h3><p>Access useful information to support school decisions.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="learning">
+  <div class="container">
+    <div class="section-heading">
+      <small>LEARNING IN ACTION</small>
+      <h2>Supporting Learning in Kenyan Schools</h2>
+      <p>Technology meets real classroom experiences.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item"><img src="images/kenyan-teacher-curriculum-planning.jpg" alt="Teacher planning a lesson"><p class="gallery-caption">Teacher planning</p></div>
+      <div class="gallery-item"><img src="images/kenyan-learners-computers.jpg" alt="Learners using computers"><p class="gallery-caption">Digital learning</p></div>
+      <div class="gallery-item"><img src="images/kenyan-science-lesson.jpg" alt="Science practical lesson"><p class="gallery-caption">Practical learning</p></div>
+      <div class="gallery-item"><img src="images/kenyan-school-football.jpg" alt="Learners playing football"><p class="gallery-caption">Sports and teamwork</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <h2>Let's Build Better Learning Experiences</h2>
+    <p>Discover how Worshipper Edu can support your school's digital journey.</p>
+    <a href="#contact" class="btn btn-gold">Get in Touch</a>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-heading">
+      <small>CONTACT US</small>
+      <h2>Let's Connect</h2>
+      <p>We would love to hear from you.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Worshipper Edu</h3>
+        <p>Supporting schools through smarter educational technology.</p>
+        <p>Website: Worshipper Edu</p>
+        <p>Location: Kenya</p>
+      </div>
+      <div class="contact-card">
+        <h3>Start a Conversation</h3>
+        <p>Contact us to learn more about the platform and its features.</p>
+        <a class="btn btn-gold" href="mailto:info@worshipperedu.com">Email Us</a>
+        <p style="font-size:12px;margin-top:12px">Replace this email address with your verified contact email before publishing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container footer-content">
+    <div>
+      <a href="#home" class="logo">Worshipper<span>Edu</span></a>
+      <p>Empowering schools. Transforming learning.</p>
+    </div>
+    <p>© <span id="year"></span> Worshipper Edu. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+  const isOpen = navLinks.classList.toggle("open");
+  menuToggle.setAttribute("aria-expanded", String(isOpen));
+  menuToggle.textContent = isOpen ? "✕" : "☰";
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.textContent = "☰";
+  });
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
